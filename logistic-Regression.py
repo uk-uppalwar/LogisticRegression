@@ -12,10 +12,10 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-df = pd.read_csv('/content/bank-additional-full (3) (1) (2).csv')
+df = pd.read_csv('/content/bank-additional-full.csv')
 df
 
-df = pd.read_csv('/content/bank-additional-full (3) (1) (2).csv',sep =';',engine= 'python',on_bad_lines= 'skip')
+df = pd.read_csv('bank-additional-full.csv', sep=';', engine='python', on_bad_lines='skip')
 df
 
 df.info()
